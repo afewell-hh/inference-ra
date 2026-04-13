@@ -19,10 +19,9 @@ Profiles
 
 Navigation
 - Catalog index: see `../../docs/catalog.md`
-- OPG‑32 — see `compositions/OPG-32/README.md`
-- OPG‑64 — see `compositions/OPG-64/README.md`
-- OPG‑128 — see `compositions/OPG-128/README.md`
-- OPG‑256 — see `compositions/OPG-256/README.md`
+- Compositions overview: `compositions/README.md`
+- OPG building blocks: `OPG-32`, `OPG-64`, `OPG-128`, `OPG-256` — see `compositions/OPG-*/README.md`
+- XOC composed clusters: `XOC-64`, `XOC-128`, `XOC-256`, `XOC-512` — see `compositions/XOC-*/README.md`
 
 What’s inside (diagram)
 - See `compositions/OPG-64/diagrams/README.md` for diagram usage. A top‑level overview diagram will be added in a future update.
