@@ -13,5 +13,6 @@ Common attributes
 - Optics: OS2 single‑mode DR‑class (default)
 
 Notes
+- The compositions in this repository are designed to work with air or liquid cooling at any density. Cooling medium and rack density are physical deployment choices that do not affect the network topology.
 - Assets are placeholders pending population.
 - See inference outline for profile selection and SLO guidance.

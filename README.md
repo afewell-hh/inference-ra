@@ -27,6 +27,9 @@ Navigation
 What’s inside (diagram)
 - See `compositions/OPG-64/diagrams/README.md` for diagram usage. A top‑level overview diagram will be added in a future update.
 
+Cooling and density
+- The compositions in this repository are designed to work with air or liquid cooling at any density. Cooling medium and rack density are physical deployment choices that do not affect the network topology.
+
 Status
 - This is a scaffold. Assets are placeholders and will be populated. Tokens mirror training where a back‑end exists; Minimal variants focus on FE+Storage and gateway assets.
 
