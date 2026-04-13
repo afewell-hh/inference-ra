@@ -3,9 +3,9 @@
 At this tier, Distributed Inference variants are typical when cross‑host coordination is required. Minimal profile is less common but can be supported by using OPG‑128 Minimal clusters in parallel.
 
 Variants
-- clos-ro--cx7-1x400g--bf3-2x200g--storage-conv-2x200g--cooling-air--dens-2srv/
-- clos-ro--cx7-1x400g--bf3-2x200g--storage-conv-2x200g--cooling-liquid--dens-8srv/
+- clos-ro--cx7-1x400g--bf3-2x200g--storage-conv-2x200g/
 
 Notes
+- The compositions in this repository are designed to work with air or liquid cooling at any density. Cooling medium and rack density are physical deployment choices that do not affect the network topology.
 - Assets are placeholders pending population.
 - Dual‑plane is optional at ≤256; prefer single‑plane unless requirements dictate otherwise.

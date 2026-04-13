@@ -6,7 +6,10 @@ Folder structure
 - `compositions/OPG-<SIZE>/` — size folders (32, 64, 128, 256)
   - `minimal-fe-converged/` — Minimal profile (no back-end)
   - Tokenized variant folders — Distributed profile (with back-end), e.g.,
-    - `clos-ro--cx7-1x400g--bf3-2x200g--storage-conv-2x200g--cooling-air--dens-2srv/`
+    - `clos-ro--cx7-1x400g--bf3-2x200g--storage-conv-2x200g/`
+
+Note on cooling and density
+- The compositions in this repository are designed to work with air or liquid cooling at any density. Cooling medium and rack density are physical deployment choices that do not affect the network topology and are not encoded in variant names.
 
 Per-variant assets (drop in the variant folder)
 - `connectivity-map.csv` — end-to-end cabling and ports
